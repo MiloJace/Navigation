@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Milo Jace's Navigation</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background:#0f172a;
+    color:white;
+}
+
+h1{
+    text-align:center;
+    padding:20px 10px 5px;
+    cursor:pointer;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:10px 20px;
+}
+
+h2{
+    margin-top:25px;
+    border-left:4px solid #60a5fa;
+    padding-left:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap:10px;
+    margin-top:10px;
+}
+
+a{
+    background:#1f2937;
+    color:#60a5fa;
+    text-decoration:none;
+    padding:12px;
+    border-radius:10px;
+    text-align:center;
+    display:block;
+    transition:0.2s;
+}
+
+a:hover{
+    background:#374151;
+    transform:translateY(-2px);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 标题：名字固定不变 -->
+<h1 onclick="toggleLang()">
+🌍 <span id="name">Milo Jace's</span> <span id="titleText">Web Navigation</span>
+</h1>
+
+<section>
+
+<h2 class="t" data-en="🤖 AI Tools" data-zh="🤖 AI工具">🤖 AI Tools</h2>
+<div class="grid">
+<a href="https://chatgpt.com" target="_blank">ChatGPT</a>
+<a href="https://claude.ai" target="_blank">Claude</a>
+<a href="https://gemini.google.com" target="_blank">Gemini</a>
+<a href="https://copilot.microsoft.com" target="_blank">Copilot</a>
+<a href="https://perplexity.ai" target="_blank">Perplexity</a>
+<a href="https://grok.x.ai" target="_blank">Grok</a>
+</div>
+
+<h2 class="t" data-en="🔎 Search Engines" data-zh="🔎 搜索引擎">🔎 Search Engines</h2>
+<div class="grid">
+<a href="https://www.google.com" target="_blank">Google</a>
+<a href="https://www.bing.com" target="_blank">Bing</a>
+<a href="https://duckduckgo.com" target="_blank">DuckDuckGo</a>
+<a href="https://search.brave.com" target="_blank">Brave Search</a>
+</div>
+
+<h2 class="t" data-en="🎥 Video" data-zh="🎥 视频">🎥 Video</h2>
+<div class="grid">
+<a href="https://www.youtube.com" target="_blank">YouTube</a>
+<a href="https://www.netflix.com" target="_blank">Netflix</a>
+<a href="https://www.disneyplus.com" target="_blank">Disney+</a>
+<a href="https://www.twitch.tv" target="_blank">Twitch</a>
+</div>
+
+<h2 class="t" data-en="💬 Social" data-zh="💬 社交">💬 Social</h2>
+<div class="grid">
+<a href="https://x.com" target="_blank">X</a>
+<a href="https://www.instagram.com" target="_blank">Instagram</a>
+<a href="https://www.facebook.com" target="_blank">Facebook</a>
+<a href="https://www.reddit.com" target="_blank">Reddit</a>
+<a href="https://www.tiktok.com" target="_blank">TikTok</a>
+<a href="https://discord.com" target="_blank">Discord</a>
+<a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+</div>
+
+<h2 class="t" data-en="💼 Tools" data-zh="💼 工具">💼 Tools</h2>
+<div class="grid">
+<a href="https://www.notion.so" target="_blank">Notion</a>
+<a href="https://github.com" target="_blank">GitHub</a>
+<a href="https://stackoverflow.com" target="_blank">StackOverflow</a>
+<a href="https://codepen.io" target="_blank">CodePen</a>
+<a href="https://replit.com" target="_blank">Replit</a>
+<a href="https://www.canva.com" target="_blank">Canva</a>
+</div>
+
+<h2 class="t" data-en="☁️ Cloud" data-zh="☁️ 云存储">☁️ Cloud</h2>
+<div class="grid">
+<a href="https://drive.google.com" target="_blank">Google Drive</a>
+<a href="https://www.dropbox.com" target="_blank">Dropbox</a>
+<a href="https://onedrive.live.com" target="_blank">OneDrive</a>
+</div>
+
+<h2 class="t" data-en="🛒 Shopping" data-zh="🛒 购物">🛒 Shopping</h2>
+<div class="grid">
+<a href="https://www.amazon.com" target="_blank">Amazon</a>
+<a href="https://www.ebay.com" target="_blank">eBay</a>
+<a href="https://www.walmart.com" target="_blank">Walmart</a>
+<a href="https://www.etsy.com" target="_blank">Etsy</a>
+</div>
+
+<h2 class="t" data-en="🗺️ Maps & Travel" data-zh="🗺️ 地图与旅行">🗺️ Maps & Travel</h2>
+<div class="grid">
+<a href="https://www.google.com/maps" target="_blank">Google Maps</a>
+<a href="https://www.booking.com" target="_blank">Booking</a>
+<a href="https://www.airbnb.com" target="_blank">Airbnb</a>
+<a href="https://www.expedia.com" target="_blank">Expedia</a>
+</div>
+
+<h2 class="t" data-en="🎵 Music" data-zh="🎵 音乐">🎵 Music</h2>
+<div class="grid">
+<a href="https://open.spotify.com" target="_blank">Spotify</a>
+<a href="https://music.youtube.com" target="_blank">YouTube Music</a>
+<a href="https://soundcloud.com" target="_blank">SoundCloud</a>
+<a href="https://music.apple.com" target="_blank">Apple Music</a>
+</div>
+
+</section>
+
+<script>
+let lang = "en";
+
+function toggleLang(){
+    lang = (lang === "en") ? "zh" : "en";
+
+    // only switch title text, NOT the name
+    document.getElementById("titleText").innerText =
+        lang === "en" ? "'s Web Navigation" : "网页导航";
+
+    document.querySelectorAll(".t").forEach(el=>{
+        el.innerText = el.getAttribute("data-" + lang);
+    });
+}
+</script>
+
+</body>
+</html>
